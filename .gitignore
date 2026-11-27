@@ -1,0 +1,25 @@
+
+# Environnement Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers locaux et secrets
+.env
+.vscode/
+
+# Données volumineuses
+data/raw/*
+data/processed/*
+
+# Modèles et checkpoints
+models/*
+outputs/
+runs/
+
+# Système
+.DS_Store
+Thumbs.db
