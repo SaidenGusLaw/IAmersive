@@ -13,7 +13,7 @@ __pycache__/
 
 # Données volumineuses
 data/raw/*
-data/processed/*
+data/clean/*
 
 # Modèles et checkpoints
 models/*
