@@ -63,3 +63,45 @@ ID2LABEL = {
     idx: label
     for idx, label in enumerate(LABELS)
 }
+
+# ==================================================
+# CONFIGURATION DE L'ENTRAINEMENT
+# ==================================================
+
+# Nombre de textes traités simultanément
+TRAIN_BATCH_SIZE = 16
+EVAL_BATCH_SIZE = 32
+
+# Nombre de parcours du dataset d'entraînement
+NUM_EPOCHS = 3
+
+# Taux d'apprentissage maximal
+LEARNING_RATE = 2e-5
+
+# Optimiseur utilisé pendant l'entraînement
+OPTIMIZER = "adamw_torch"
+
+# Stratégie d'évolution du taux d'apprentissage
+LR_SCHEDULER_TYPE = "linear"
+
+# Proportion des steps consacrés au warmup
+WARMUP_RATIO = 0.1
+
+# Coefficient de régularisation des poids
+WEIGHT_DECAY = 0.01
+
+# Nombre de batches avant une mise à jour des poids
+GRADIENT_ACCUMULATION_STEPS = 1
+
+# Configuration de la précision mixte
+BF16 = True
+FP16 = False
+
+# Métrique utilisée pour sélectionner le meilleur modèle
+METRIC_FOR_BEST_MODEL = "f1"
+
+# Dossier de sauvegarde des résultats d'entraînement
+TRAINING_OUTPUT_DIR = MODELS_DIR / "camembert_baseline"
+
+# Dossier de sauvegarde du modèle final
+FINAL_MODEL_PATH = MODELS_DIR / "camembert_emotion"
