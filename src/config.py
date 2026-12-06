@@ -105,3 +105,7 @@ TRAINING_OUTPUT_DIR = MODELS_DIR / "camembert_baseline"
 
 # Dossier de sauvegarde du modèle final
 FINAL_MODEL_PATH = MODELS_DIR / "camembert_emotion"
+
+# Désactiver le profilage mémoire pour éviter
+# les ralentissements observés expérimentalement
+SKIP_MEMORY_METRICS = True
