@@ -1,0 +1,168 @@
+example_id,text,label,predicted_label,correct
+11,"Que vous soyez ici, maintenant, relève de la pure sorcellerie.",surprise,colere,False
+14,Le mot de passe de mon ordinateur a été changé.,peur,neutre,False
+16,L'air de la cantine était chargé de frustrations professionnelles et de bouffe de merde.,colere,degout,False
+74,Votre absence de courage moral est la pire des lâchetés.,degout,colere,False
+98,L'odeur du poisson qui a tourné est un avertissement olfactif sans appel.,degout,peur,False
+106,L'accord de paix a été signé entre les deux nations ennemies.,surprise,neutre,False
+126,Cette administration est une machine à produire de la merde paperassière.,degout,colere,False
+144,"Ce politicien est une ordure, un déchet toxique pour la démocratie.",degout,colere,False
+148,Ce film est une perte de deux heures de ma vie que je ne récupérerai jamais.,colere,tristesse,False
+154,Son interprétation du personnage était si intense qu'elle en était presque effrayante.,surprise,peur,False
+164,Je suis mort de trac avant de monter sur scène pour mon discours.,peur,tristesse,False
+166,L'entreprise a décidé de devenir une coopérative.,surprise,neutre,False
+195,Le rapport sur la fonte du permafrost et ses conséquences est terrifiant.,tristesse,peur,False
+196,Le champignon atomique grandit à l'horizon.,peur,surprise,False
+209,Ce plat est une insulte à la cuisine italienne.,colere,degout,False
+222,"Ce n'est pas un travail, c'est une expérience sociale sur la résistance humaine.",colere,tristesse,False
+228,Un silence de plomb s'était abattu sur la classe après l'annonce.,peur,surprise,False
+250,"Ma demande de formation a été rejetée pour des raisons budgétaires, mais ils ont acheté un nouveau baby-foot.",colere,tristesse,False
+275,Le colis est arrivé avec un mois d'avance.,surprise,neutre,False
+288,Son sourire faux ne parvient pas à masquer la noirceur de son âme.,degout,tristesse,False
+298,La tension dans la pièce était si épaisse qu'on aurait pu la couper au couteau.,peur,colere,False
+309,Les gens autour de moi ont tous le même visage.,peur,surprise,False
+314,"La salle d'attente des urgences était surpeuplée, bruyante et sentait le désinfectant et l'angoisse.",degout,colere,False
+334,Le bonheur est un train que j'ai regardé passer depuis le quai.,tristesse,joie,False
+357,"Le silence dans la voiture était une arme, lourd et menaçant.",colere,peur,False
+358,"Franchement, la façon dont il te regarde me met très mal à l'aise.",peur,degout,False
+425,Ce contrat de merde est un piège à cons.,degout,colere,False
+431,Je crois que j'ai besoin d'un manuel.,surprise,neutre,False
+439,La discussion a dérivé sur des sujets d'une bassesse incroyable.,degout,colere,False
+441,L'attente des résultats d'analyse est une véritable torture.,peur,tristesse,False
+443,La nouvelle de cette catastrophe aérienne m'a laissé sans voix.,tristesse,surprise,False
+444,"Ce papier toilette est rêche comme du papier de verre, une torture pour le cul.",colere,degout,False
+451,Est-ce que tu as bien verrouillé la porte ?,peur,neutre,False
+455,Il n'a même pas remarqué que j'avais changé de coiffure.,tristesse,surprise,False
+458,"Le programme a développé un sens de l'humour, c'est perturbant.",surprise,tristesse,False
+463,Le génome humain contient de l'ADN d'origine virale.,surprise,neutre,False
+464,"Il a roté bruyamment à table, sans s'excuser, c'est d'une vulgarité sans nom.",degout,colere,False
+470,Ma motivation est une bougie qu'un courant d'air vient d'éteindre.,tristesse,joie,False
+481,Ce rat a quitté l'entreprise en volant des données.,colere,surprise,False
+488,"Laisse-moi deviner, c'est encore une de tes idées à la con ?",colere,surprise,False
+504,"Son amitié est une monnaie d'échange, rien de plus.",degout,tristesse,False
+507,L'air sent la viande avariée et l'ozone.,peur,degout,False
+512,"Leur couple est un théâtre pour la galerie, en coulisses c'est l'enfer.",degout,colere,False
+518,Le film a reçu la palme d'or.,neutre,surprise,False
+520,Une brume matinale enveloppait le lac d'un silence cotonneux.,tristesse,surprise,False
+561,La montée des populismes en Europe est un cauchemar dont on ne se réveille pas.,degout,tristesse,False
+565,"Il a chié sur le paillasson du voisin pour se venger, quel taré.",degout,colere,False
+610,Je regarde sa gamelle vide et les larmes me montent aux yeux.,tristesse,peur,False
+611,Le blanchiment des coraux est la vision d'un monde qui perd ses couleurs.,tristesse,degout,False
+662,Je suis une forteresse assiégée par ma propre armée de doutes.,tristesse,peur,False
+666,Il y a une porte là où il y avait un mur hier.,surprise,peur,False
+692,Le perroquet a répété la conversation.,surprise,neutre,False
+707,"L'air était saturé par les gaz d'échappement, c'était irrespirable.",degout,colere,False
+717,Sa capacité de calcul mental est celle d'un ordinateur.,surprise,neutre,False
+737,Le diagnostic de l'IA est plus précis que celui du médecin.,surprise,neutre,False
+754,"Ce livre est une insulte à la littérature, un pur produit marketing.",degout,colere,False
+767,Leur petit cénacle littéraire est un nid de snobisme et de médisance.,degout,colere,False
+776,Le résultat de cette élection a été un véritable coup de massue.,tristesse,surprise,False
+796,"Non, non, non, pas ça...",peur,surprise,False
+810,Je bouillonne en lisant les actualités ce matin.,colere,joie,False
+811,Le 'plat du jour' est 'Long Porc'.,peur,neutre,False
+819,"Je suis en train de devenir un monstre, et je commence à m'y habituer.",colere,peur,False
+889,Je suis au fond du seau.,tristesse,peur,False
+904,Le parquet de la vieille maison craquait sous des pas inexistants.,tristesse,peur,False
+906,Le grenier était un labyrinthe d'ombres et de souvenirs oubliés.,peur,tristesse,False
+908,L'indice boursier a connu sa plus forte hausse de l'histoire.,surprise,neutre,False
+920,C'est un rêve qui devient réalité.,joie,surprise,False
+950,"Le verdict du procès a été rendu, et c'est un acquittement général.",surprise,joie,False
+951,La seule source de lumière était la lueur blafarde de la lune à travers les nuages.,tristesse,peur,False
+952,Le goût du lait maternel d'une autre espèce est une expérience anthropologique étrange.,degout,surprise,False
+959,La montée de l'intolérance et du nationalisme en Europe est un spectacle affligeant.,degout,tristesse,False
+967,Les autres passagers de ce bus sont des mannequins.,peur,neutre,False
+976,"La vue d'un champ de bataille de la guerre de 14, avec les os qui remontent encore.",degout,tristesse,False
+977,La nouvelle de la marée noire qui souille des kilomètres de côte est écœurante.,tristesse,degout,False
+979,La pression sociale pour afficher un bonheur constant est une source de grande souffrance.,degout,tristesse,False
+988,"Ce sandwich est une arnaque, il n'y a rien dedans, que du pain et de la tristesse.",colere,degout,False
+989,La danse des lucioles dans la nuit d'été est un ballet féerique.,surprise,joie,False
+992,Je suis resté comme deux ronds de flan.,surprise,colere,False
+1021,Tu sais comment fonctionne cet appareil ?,neutre,surprise,False
+1030,La température de la pièce a chuté de vingt degrés en une seconde.,peur,surprise,False
+1031,Ce livre sur les génocides du XXe siècle est une lecture nécessaire mais insoutenable.,tristesse,peur,False
+1035,La Chine a annoncé une mission habitée vers Mars.,surprise,neutre,False
+1051,L'intensité de la tempête qui s'est levée en quelques secondes était terrifiante.,surprise,peur,False
+1076,Nous avons réalisé que nous étions dans le mauvais train.,surprise,tristesse,False
+1078,Mon sang bouillonne dans mes veines.,colere,peur,False
+1097,"Des cloportes sont sortis quand j'ai soulevé le pot de fleurs, berk.",degout,peur,False
+1108,L'odeur de renfermé ajoutait à l'irritation générale.,colere,degout,False
+1123,La chaleur moite de la jungle urbaine exacerbait les tensions.,colere,tristesse,False
+1132,Je crois que je vais avoir besoin d'un moment pour digérer ça.,surprise,tristesse,False
+1133,L'impunité de ce PDG après le scandale est écœurante.,colere,degout,False
+1162,Le 'jeu' n'est pas un jeu.,peur,neutre,False
+1163,Je donnerais n'importe quoi pour être ailleurs.,peur,colere,False
+1175,"Cette mélodie, entendue une seule fois, est restée gravée dans ma mémoire.",surprise,tristesse,False
+1185,Cette culture d'entreprise toxique me donne la nausée.,colere,degout,False
+1197,"L'architecture de ce quartier neuf est stérile, répétitive et sans âme.",degout,tristesse,False
+1200,"J'ai la gorge serrée, je peux à peine parler.",tristesse,peur,False
+1208,Cette maison est remplie de souvenirs d'un temps plus heureux.,tristesse,joie,False
+1223,"La façon dont ils traitent leurs employés est inhumaine, c'est de l'esclavage moderne.",colere,degout,False
+1226,Le mépris dans son regard pendant que je parlais était difficile à supporter.,tristesse,colere,False
+1229,Le manque de reconnaissance dans cette boîte est insultant.,colere,degout,False
+1240,Mon cerveau refuse de croire ce que mes yeux lui montrent.,surprise,peur,False
+1241,Cette série est devenue incroyablement sombre d'une saison à l'autre.,surprise,tristesse,False
+1243,Le programme informatique a développé une routine non-codée.,surprise,neutre,False
+1249,La cruauté envers les animaux est une chose que je ne comprendrai jamais et qui m'accable.,tristesse,degout,False
+1263,La destruction de cette forêt ancienne pour une autoroute est un non-sens écologique.,tristesse,degout,False
+1286,La rivière semble couler vers le haut.,surprise,peur,False
+1295,Son silence était plus éloquent que n'importe quel discours.,tristesse,surprise,False
+1356,J'ai l'impression de couler doucement.,tristesse,peur,False
+1375,Je ne décolère pas après avoir entendu les dernières nouvelles économiques.,colere,joie,False
+1381,La lumière de la lune projette une ombre qui n'est pas la mienne.,peur,tristesse,False
+1383,La gestion de cette crise a été un échec lamentable.,degout,tristesse,False
+1404,"Ce chili sin carne est si parfumé, personne ne devine qu'il n'y a pas de viande.",joie,surprise,False
+1424,Je suis partant.,joie,neutre,False
+1426,Cette décision arbitrale a complètement gâché le match.,colere,tristesse,False
+1437,Le pillage du patrimoine d'un pays en guerre est une double peine.,tristesse,degout,False
+1471,L'atmosphère d'un sous-sol sombre et humide est le décor parfait pour un cauchemar.,degout,peur,False
+1474,J'ai le goût du sang dans la bouche à force de me mordre l'intérieur des joues.,colere,degout,False
+1481,Une éruption volcanique a eu lieu sur une île isolée.,neutre,surprise,False
+1482,"Ce n'est pas un travail, c'est une comédie humaine qui a mal tourné.",colere,tristesse,False
+1492,Mon e-mail de plainte a reçu une réponse personnelle du PDG.,surprise,neutre,False
+1497,Son regard vide fixait un point invisible au loin.,tristesse,peur,False
+1514,Je viens de lire le fichier 'À lire en dernier' sur l'ordinateur de mon mari disparu.,peur,tristesse,False
+1517,"Leur discours est une bouillie infâme pour les oreilles, un vomi verbal.",colere,degout,False
+1527,Je me sens comme un simple numéro dans cette immense université.,tristesse,joie,False
+1528,La façon dont ils ont géré ça est un scandale.,colere,degout,False
+1536,Cette situation est une comédie tragique écrite par un auteur sadique.,colere,degout,False
+1563,La crise de la dette publique est une menace qui pèse sur notre avenir.,peur,tristesse,False
+1564,Nous avons reçu une invitation pour le mariage royal !,surprise,joie,False
+1606,Cette journée est une succession d'échecs et de frustrations.,colere,tristesse,False
+1614,L'injonction au bonheur et à la productivité est une double peine pour ceux qui souffrent.,degout,tristesse,False
+1676,Le discours du premier ministre était d'une hypocrisie à faire vomir.,colere,degout,False
+1695,Mes sourcils ont atteint mon cuir chevelu.,surprise,peur,False
+1698,Le virus s'est échappé du laboratoire.,peur,surprise,False
+1701,"Leur relation est une transaction, un arrangement d'affaires qui n'a rien à voir avec l'amour.",degout,tristesse,False
+1729,Un filet de lumière poussiéreux traversait la grange silencieuse.,tristesse,peur,False
+1733,J'ai une boule de cafard dans la gorge.,tristesse,degout,False
+1797,Ce remake de film classique est un sacrilège cinématographique.,degout,colere,False
+1803,Je ne me suis jamais senti aussi vulnérable.,peur,tristesse,False
+1807,"Leur relation est une lente asphyxie mutuelle, c'est un spectacle triste et laid.",degout,tristesse,False
+1812,La brume d'automne enveloppait le paysage d'un voile gris.,neutre,tristesse,False
+1821,L'élection s'est jouée à une seule voix près.,surprise,neutre,False
+1841,Le grincement de la balançoire dans le jardin vide était d'une tristesse sinistre.,peur,tristesse,False
+1849,Le silence complice de l'assemblée face à ses mensonges était assourdissant.,degout,peur,False
+1866,La cage est trop petite pour se tenir debout ou s'allonger.,peur,neutre,False
+1879,Le son du verre brisé quelque part dans la maison figea tout le monde.,colere,peur,False
+1884,"Ce bouillon dashi maison change complètement le goût de mes soupes, c'est une révélation.",joie,surprise,False
+1888,Les images de la famine dans la corne de l'Afrique sont insoutenables.,tristesse,peur,False
+1893,Le niveau d'absurdité vient de monter d'un cran.,surprise,colere,False
+1894,"Ce film de slasher est un classique du genre, simple mais terriblement efficace.",peur,joie,False
+1898,"J'ai trouvé une limace dans mes fraises, la récolte est ruinée.",degout,tristesse,False
+1904,J'ai trouvé une de mes photos d'enfance clouée sur la porte de ma cave.,peur,tristesse,False
+1921,Comment a-t-il pu entrer ?,peur,surprise,False
+1932,"Le réalisateur a admis que la fin était un rêve, ça ruine tout !",surprise,tristesse,False
+1939,Une ambiance de fin du monde régnait dans les rues désertes.,peur,tristesse,False
+1943,Ses larmes laissent des sillons d'acide sur son visage.,peur,colere,False
+1944,Cette biographie n'est qu'un exercice de lèche-bottes éhonté.,degout,colere,False
+1947,L'épave du Titanic est menacée par une bactérie mangeuse de métal.,surprise,peur,False
+2008,Voir ces animaux marins piégés dans nos déchets est une vision d'horreur.,tristesse,degout,False
+2022,Une odeur de poissonnerie fermée depuis trois jours flottait dans la rue.,degout,tristesse,False
+2032,J'ai épuisé toute ma réserve de 'zen'.,colere,tristesse,False
+2034,"Mon calme n'est qu'une façade qui se fissure, et derrière, c'est l'enfer.",colere,tristesse,False
+2048,Cette forêt où la lumière ne pénètre jamais est un monde de pénombre et de mystère.,surprise,tristesse,False
+2054,Les images de la ville après le bombardement sont une vision d'apocalypse.,tristesse,peur,False
+2059,Le gouvernement a décidé de rendre les transports en commun gratuits.,surprise,neutre,False
+2062,J'en ai le souffle coupé.,surprise,peur,False
+2075,"Ce stage de merde, c'est de l'exploitation pure et simple.",degout,colere,False
+2089,Mais pourquoi tu as touché à mes affaires ?,colere,surprise,False

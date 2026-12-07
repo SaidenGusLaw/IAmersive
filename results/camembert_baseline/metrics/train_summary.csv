@@ -1,0 +1,2 @@
+train_loss,train_runtime,train_samples_per_second,train_steps_per_second
+0.5980328017437568,158.449,185.511,11.606

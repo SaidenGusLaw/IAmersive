@@ -1,0 +1,36 @@
+{
+    "experiment_name": "camembert_baseline",
+    "model_name": "almanach/camembert-base",
+    "dataset_name": "JusteLeo/French-emotion",
+    "seed": 42,
+    "max_length": 64,
+    "num_labels": 7,
+    "label2id": {
+        "colere": 0,
+        "degout": 1,
+        "joie": 2,
+        "neutre": 3,
+        "peur": 4,
+        "surprise": 5,
+        "tristesse": 6
+    },
+    "id2label": {
+        "0": "colere",
+        "1": "degout",
+        "2": "joie",
+        "3": "neutre",
+        "4": "peur",
+        "5": "surprise",
+        "6": "tristesse"
+    },
+    "dataset_sizes": {
+        "train": 9798,
+        "validation": 2099,
+        "test": 2099
+    },
+    "training_method": "full_fine_tuning",
+    "total_parameters": 110627335,
+    "trainable_parameters": 110627335,
+    "best_checkpoint": "checkpoint-1839",
+    "final_model": "camembert_emotion"
+}

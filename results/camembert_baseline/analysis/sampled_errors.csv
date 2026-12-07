@@ -1,0 +1,34 @@
+example_id,text,label,predicted_label,correct
+2032,J'ai épuisé toute ma réserve de 'zen'.,colere,tristesse,False
+1133,L'impunité de ce PDG après le scandale est écœurante.,colere,degout,False
+1528,La façon dont ils ont géré ça est un scandale.,colere,degout,False
+1223,"La façon dont ils traitent leurs employés est inhumaine, c'est de l'esclavage moderne.",colere,degout,False
+488,"Laisse-moi deviner, c'est encore une de tes idées à la con ?",colere,surprise,False
+2022,Une odeur de poissonnerie fermée depuis trois jours flottait dans la rue.,degout,tristesse,False
+767,Leur petit cénacle littéraire est un nid de snobisme et de médisance.,degout,colere,False
+1797,Ce remake de film classique est un sacrilège cinématographique.,degout,colere,False
+959,La montée de l'intolérance et du nationalisme en Europe est un spectacle affligeant.,degout,tristesse,False
+464,"Il a roté bruyamment à table, sans s'excuser, c'est d'une vulgarité sans nom.",degout,colere,False
+1404,"Ce chili sin carne est si parfumé, personne ne devine qu'il n'y a pas de viande.",joie,surprise,False
+1884,"Ce bouillon dashi maison change complètement le goût de mes soupes, c'est une révélation.",joie,surprise,False
+920,C'est un rêve qui devient réalité.,joie,surprise,False
+1424,Je suis partant.,joie,neutre,False
+1021,Tu sais comment fonctionne cet appareil ?,neutre,surprise,False
+1812,La brume d'automne enveloppait le paysage d'un voile gris.,neutre,tristesse,False
+518,Le film a reçu la palme d'or.,neutre,surprise,False
+1481,Une éruption volcanique a eu lieu sur une île isolée.,neutre,surprise,False
+1939,Une ambiance de fin du monde régnait dans les rues désertes.,peur,tristesse,False
+1163,Je donnerais n'importe quoi pour être ailleurs.,peur,colere,False
+906,Le grenier était un labyrinthe d'ombres et de souvenirs oubliés.,peur,tristesse,False
+1841,Le grincement de la balançoire dans le jardin vide était d'une tristesse sinistre.,peur,tristesse,False
+451,Est-ce que tu as bien verrouillé la porte ?,peur,neutre,False
+1564,Nous avons reçu une invitation pour le mariage royal !,surprise,joie,False
+950,"Le verdict du procès a été rendu, et c'est un acquittement général.",surprise,joie,False
+1286,La rivière semble couler vers le haut.,surprise,peur,False
+1240,Mon cerveau refuse de croire ce que mes yeux lui montrent.,surprise,peur,False
+992,Je suis resté comme deux ronds de flan.,surprise,colere,False
+1888,Les images de la famine dans la corne de l'Afrique sont insoutenables.,tristesse,peur,False
+1200,"J'ai la gorge serrée, je peux à peine parler.",tristesse,peur,False
+1497,Son regard vide fixait un point invisible au loin.,tristesse,peur,False
+1226,Le mépris dans son regard pendant que je parlais était difficile à supporter.,tristesse,colere,False
+662,Je suis une forteresse assiégée par ma propre armée de doutes.,tristesse,peur,False

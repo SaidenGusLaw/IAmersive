@@ -109,3 +109,15 @@ FINAL_MODEL_PATH = MODELS_DIR / "camembert_emotion"
 # Désactiver le profilage mémoire pour éviter
 # les ralentissements observés expérimentalement
 SKIP_MEMORY_METRICS = True
+
+
+# Définir les chemins des résultats expérimentaux
+RESULTS_DIR = PROJECT_ROOT / "results"
+
+BASELINE_RESULTS_DIR = RESULTS_DIR / "camembert_baseline"
+
+METRICS_DIR = BASELINE_RESULTS_DIR / "metrics"
+
+FIGURES_DIR = BASELINE_RESULTS_DIR / "figures"
+
+ANALYSIS_DIR = BASELINE_RESULTS_DIR / "analysis"

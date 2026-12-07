@@ -1,0 +1,8 @@
+true_label,colere,degout,joie,neutre,peur,surprise,tristesse
+colere,268,14,2,0,4,3,9
+degout,15,267,0,0,4,1,13
+joie,0,0,296,1,0,3,0
+neutre,0,0,0,295,0,3,1
+peur,3,2,1,6,271,7,10
+surprise,3,0,3,14,8,265,7
+tristesse,1,7,4,0,13,5,270

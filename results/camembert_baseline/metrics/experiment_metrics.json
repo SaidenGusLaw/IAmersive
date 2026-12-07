@@ -1,0 +1,31 @@
+{
+    "training": {
+        "train_runtime": 158.449,
+        "train_samples_per_second": 185.511,
+        "train_steps_per_second": 11.606,
+        "total_flos": 385708316427900.0,
+        "train_loss": 0.5980328017437568,
+        "epoch": 3.0
+    },
+    "validation": {
+        "eval_loss": 0.3016255795955658,
+        "eval_accuracy": 0.920438303954264,
+        "eval_precision": 0.9204768820637546,
+        "eval_recall": 0.9204698200350373,
+        "eval_f1": 0.9201831317204583
+    },
+    "test": {
+        "test_loss": 0.30715110898017883,
+        "test_accuracy": 0.9190090519294902,
+        "test_precision": 0.9192421824401961,
+        "test_recall": 0.9190348781653129,
+        "test_f1": 0.9188969582060578,
+        "test_runtime": 1.3818,
+        "test_samples_per_second": 1519.009,
+        "test_steps_per_second": 47.763
+    },
+    "best_checkpoint": {
+        "name": "checkpoint-1839",
+        "f1_macro": 0.9201831317204583
+    }
+}
