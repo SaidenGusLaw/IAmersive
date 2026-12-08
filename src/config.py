@@ -134,3 +134,14 @@ LITERARY_RESULTS_DIR = RESULTS_DIR / "literary_evaluation"
 LITERARY_METRICS_DIR = LITERARY_RESULTS_DIR / "metrics"
 LITERARY_FIGURES_DIR = LITERARY_RESULTS_DIR / "figures"
 LITERARY_ANALYSIS_DIR = LITERARY_RESULTS_DIR / "analysis"
+
+# Couleurs associées aux émotions
+EMOTION_COLORS = {
+    "colere": "#EF4444",
+    "degout": "#14B8A6",
+    "joie": "#22C55E",
+    "neutre": "#9CA3AF",
+    "peur": "#A855F7",
+    "surprise": "#F59E0B",
+    "tristesse": "#3B82F6"
+}
