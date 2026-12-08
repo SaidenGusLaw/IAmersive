@@ -121,3 +121,16 @@ METRICS_DIR = BASELINE_RESULTS_DIR / "metrics"
 FIGURES_DIR = BASELINE_RESULTS_DIR / "figures"
 
 ANALYSIS_DIR = BASELINE_RESULTS_DIR / "analysis"
+
+# Corpus d'évaluation littéraire
+LITERARY_DATASET_PATH = (
+    DATA_DIR / "evaluation" / "literary_dialogues.csv"
+)
+
+
+# Répertoires des résultats de l'évaluation littéraire
+LITERARY_RESULTS_DIR = RESULTS_DIR / "literary_evaluation"
+
+LITERARY_METRICS_DIR = LITERARY_RESULTS_DIR / "metrics"
+LITERARY_FIGURES_DIR = LITERARY_RESULTS_DIR / "figures"
+LITERARY_ANALYSIS_DIR = LITERARY_RESULTS_DIR / "analysis"

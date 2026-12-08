@@ -1,0 +1,8 @@
+,colere,degout,joie,neutre,peur,surprise,tristesse
+colere,7,0,1,0,3,0,0
+degout,2,3,0,1,2,1,1
+joie,0,0,3,0,2,4,1
+neutre,0,0,0,3,4,2,1
+peur,1,0,0,1,8,1,1
+surprise,0,0,0,0,1,8,0
+tristesse,1,0,0,0,5,1,2

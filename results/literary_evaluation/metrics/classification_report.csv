@@ -1,0 +1,11 @@
+,precision,recall,f1-score,support
+colere,0.0,0.0,0.0,0.0
+degout,0.0,0.0,0.0,0.0
+joie,0.0,0.0,0.0,0.0
+neutre,0.0,0.0,0.0,0.0
+peur,0.0,0.0,0.0,0.0
+surprise,0.0,0.0,0.0,0.0
+tristesse,0.0,0.0,0.0,0.0
+micro avg,0.0,0.0,0.0,0.0
+macro avg,0.0,0.0,0.0,0.0
+weighted avg,0.0,0.0,0.0,0.0

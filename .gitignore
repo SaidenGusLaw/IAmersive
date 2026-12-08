@@ -23,3 +23,12 @@ runs/
 # Système
 .DS_Store
 Thumbs.db
+
+# Corpus littéraire et résultats contenant les textes originaux
+data/evaluation/
+results/literary_evaluation/analysis/predictions.csv
+results/literary_evaluation/analysis/errors.csv
+
+# Résultats intermédiaires des tests de reproductibilité
+results/pipeline_test/
+results/camembert_pipeline_v2/
