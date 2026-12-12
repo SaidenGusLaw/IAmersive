@@ -1,0 +1,45 @@
+
+# Environnement Python local
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Git
+.git/
+.gitignore
+
+# Environnement de développement
+.vscode/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.pytest_cache/
+
+# Exclure les données d'entraînement
+data/
+
+# Exclure tous les modèles sauf celui utilisé par le MVP
+models/*
+!models/camembert_emotion/
+!models/camembert_emotion/**
+
+# Expérimentations et résultats
+notebooks/
+results/
+outputs/
+runs/
+
+# Tests
+tests/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Archives de distribution Docker
+iamersive-*.tar

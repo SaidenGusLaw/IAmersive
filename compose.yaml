@@ -1,0 +1,18 @@
+
+services:
+  iamersive:
+
+    # Construire l'image à partir du Dockerfile
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    # Nom et version de notre image
+    image: iamersive:0.1.0
+
+    # Nom du conteneur
+    container_name: iamersive
+
+    # Rendre Streamlit accessible depuis Windows
+    ports:
+      - "127.0.0.1:8501:8501"

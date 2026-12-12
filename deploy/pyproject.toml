@@ -1,0 +1,22 @@
+
+[project]
+name = "iamersive-deploy"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+
+# Versions identiques à notre environnement d'entraînement
+dependencies = [
+    "torch==2.15.0",
+    "transformers==5.24.1",
+    "streamlit==1.68.0",
+]
+
+# Utiliser la version CPU de PyTorch
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+# Index officiel de PyTorch pour le CPU
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
